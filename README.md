@@ -231,6 +231,7 @@ All leetcode problems at one place
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2512-reward-top-k-students](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2512-reward-top-k-students) |
 | [3163-string-compression-iii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3163-string-compression-iii) |
+| [3775-reverse-words-with-same-vowel-count](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -329,6 +330,7 @@ All leetcode problems at one place
 | [0658-find-k-closest-elements](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2576-find-the-maximum-number-of-marked-indices) |
+| [3775-reverse-words-with-same-vowel-count](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -381,6 +383,7 @@ All leetcode problems at one place
 | [0867-transpose-matrix](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [0874-walking-robot-simulation](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0874-walking-robot-simulation) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3775-reverse-words-with-same-vowel-count](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
 ## Greedy
 |  |
 | ------- |
