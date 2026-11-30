@@ -232,6 +232,7 @@ All leetcode problems at one place
 | [2512-reward-top-k-students](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2512-reward-top-k-students) |
 | [3163-string-compression-iii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3163-string-compression-iii) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3794-reverse-string-prefix](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3794-reverse-string-prefix) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -331,6 +332,7 @@ All leetcode problems at one place
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3794-reverse-string-prefix](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/3794-reverse-string-prefix) |
 ## Breadth-First Search
 |  |
 | ------- |
