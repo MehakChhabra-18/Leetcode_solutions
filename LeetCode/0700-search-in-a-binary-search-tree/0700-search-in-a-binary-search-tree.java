@@ -15,23 +15,13 @@
  */
 class Solution {
     public TreeNode searchBST(TreeNode root, int val) {
-        TreeNode curr=root;
-        while(curr!=null)
+        if(root==null) return null;
+        if(root.val==val) return root;
+        else if(val>root.val)
         {
-            if(curr.val==val)
-            {
-                return curr;
-            }
-            else if(val<curr.val)
-            {
-                curr=searchBST(root.left,val);
-            }
-            else
-            {
-                curr=searchBST(root.right,val);
-            }
+            return searchBST(root.right,val);
         }
-
-        return null;
+            return searchBST(root.left,val);
+        
     }
 }

@@ -15,15 +15,14 @@
  */
 class Solution {
     public TreeNode insertIntoBST(TreeNode root, int val) {
-        TreeNode node=new TreeNode(val);
-        if(root==null) return node;
-        if(val<root.val)
-        {
-            root.left=insertIntoBST(root.left,val);
-        }
-        else
+        if(root==null) return new TreeNode(val);
+        if(val>root.val)
         {
             root.right=insertIntoBST(root.right,val);
+        }
+        else if(val<root.val)
+        {
+            root.left=insertIntoBST(root.left,val);
         }
 
         return root;

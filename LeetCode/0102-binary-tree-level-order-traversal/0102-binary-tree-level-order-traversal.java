@@ -22,7 +22,7 @@ class Solution {
         while(!q.isEmpty())
         {
             int size=q.size();
-            ArrayList<Integer> temp=new ArrayList<>();
+            List<Integer> temp=new ArrayList<>();
             for(int i=0;i<size;i++)
             {
                 TreeNode curr=q.poll();
@@ -30,12 +30,9 @@ class Solution {
                 if(curr.left!=null) q.add(curr.left);
                 if(curr.right!=null) q.add(curr.right);
             }
-
             ans.add(temp);
         }
 
         return ans;
-        
-        
     }
 }

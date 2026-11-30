@@ -6,13 +6,14 @@ class Solution {
             map.put(num,map.getOrDefault(num,0)+1);
         }
 
-        PriorityQueue<Integer> pq=new PriorityQueue<>(
-            (a,b)->map.get(a)-map.get(b)
-        );
-
-        for(int x:map.keySet())
+        PriorityQueue<Integer> pq=new PriorityQueue<>((a,b)->
         {
-            pq.add(x);
+            return map.get(a)-map.get(b);
+        });
+
+        for(int num:map.keySet())
+        {
+            pq.add(num);
             if(pq.size()>k)
             {
                 pq.poll();
@@ -20,12 +21,14 @@ class Solution {
         }
 
         int[] ans=new int[k];
-        for(int i=0;i<k;i++)
+        int i=0;
+        while(!pq.isEmpty())
         {
             ans[i]=pq.poll();
+            i++;
         }
 
         return ans;
-
     }
+
 }

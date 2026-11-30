@@ -14,28 +14,28 @@
  * }
  */
 class Solution {
+    StringBuilder sb=new StringBuilder();
     public String tree2str(TreeNode root) {
-        if(root==null) return "";
-        StringBuilder sb=new StringBuilder();
-        sb.append(root.val);
-        if(root.left!=null)
-        {
-            sb.append("(");
-            sb.append(tree2str(root.left));
-            sb.append(")");
-        }        
+        preorder(root);
+        return sb.toString();
+    }
 
-        if(root.right!=null)
+    public void preorder(TreeNode root)
+    {
+        if(root==null) return;
+        sb.append(root.val);
+        if(root.left!=null || root.right!=null)
         {
-            if(root.left==null)
-            {
-                sb.append("()");
-            }
             sb.append("(");
-            sb.append(tree2str(root.right));
+            preorder(root.left);
             sb.append(")");
         }
 
-        return sb.toString();
+        if(root.right!=null)
+        {
+            sb.append("(");
+            preorder(root.right);
+            sb.append(")");
+        }
     }
 }

@@ -13,30 +13,30 @@
  *     }
  * }
  */
+
+ //key idea- inorder traversal store it in a arraylist and then reconstruct bst
 class Solution {
-    public void inorder(TreeNode root, ArrayList<Integer> list) {
-        if (root == null)
-            return;
-        inorder(root.left, list);
-        list.add(root.val);
-        inorder(root.right, list);
-    }
-
+    ArrayList<Integer> list=new ArrayList<>();
     public TreeNode balanceBST(TreeNode root) {
-        ArrayList<Integer> list = new ArrayList<>();
-        inorder(root, list);
-        return makeBST(list, 0, list.size() - 1);
+        inorder(root,list);
+        return constructBST(0,list.size()-1);
     }
 
-    public TreeNode makeBST(ArrayList<Integer> list, int l, int r) {
-        if (l > r) {
-            return null;
-        }
-        int mid = l + (r - l) / 2;
-        TreeNode root = new TreeNode(list.get(mid));
-        root.left = makeBST(list, l, mid - 1);
-        root.right = makeBST(list, mid + 1, r);
-
+    public TreeNode constructBST(int left,int right)
+    {
+        if(left>right) return null;
+        int mid=(left)+(right-left)/2;
+        TreeNode root=new TreeNode(list.get(mid));
+        root.left=constructBST(left,mid-1);
+        root.right=constructBST(mid+1,right);
         return root;
+    }
+
+    public void inorder(TreeNode root,ArrayList<Integer> list)
+    {
+        if(root==null) return;
+        inorder(root.left,list);
+        list.add(root.val);
+        inorder(root.right,list);
     }
 }
