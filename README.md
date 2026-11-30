@@ -476,4 +476,8 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/2185-counting-words-with-a-given-prefix) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
