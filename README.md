@@ -9,6 +9,7 @@ All leetcode problems at one place
 | ------- |
 | [0056-merge-intervals](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
+| [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Sorting
 |  |
@@ -24,6 +25,7 @@ All leetcode problems at one place
 | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
+| [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -50,4 +52,20 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
+## Segment Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
