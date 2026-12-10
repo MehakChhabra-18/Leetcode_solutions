@@ -38,6 +38,7 @@ All leetcode problems at one place
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
@@ -86,4 +87,16 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
