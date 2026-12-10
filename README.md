@@ -11,6 +11,7 @@ All leetcode problems at one place
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
+| [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Sorting
 |  |
@@ -33,6 +34,7 @@ All leetcode problems at one place
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
+| [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 ## String
 |  |
 | ------- |
@@ -75,4 +77,8 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
+## Hash Table
+|  |
+| ------- |
+| [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 <!---LeetCode Topics End-->
