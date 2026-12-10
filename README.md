@@ -39,6 +39,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Binary Search
 |  |
@@ -81,4 +82,8 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
