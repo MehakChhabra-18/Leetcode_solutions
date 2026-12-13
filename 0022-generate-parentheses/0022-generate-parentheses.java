@@ -1,10 +1,5 @@
 class Solution {
-    public List<String> generateParenthesis(int n) {
-        List<String> ans=new ArrayList<>();
-        solve(n,0,0,"",ans);
-        return ans;
-    }
-    public void solve(int n,int open,int close,String temp,List<String> ans)
+    public static void solve(int n,int open,int close,String temp,List<String> ans)
     {
         if(temp.length()==2*n)
         {
@@ -20,5 +15,10 @@ class Solution {
         {
             solve(n,open,close+1,temp+")",ans);
         }
+    }
+    public List<String> generateParenthesis(int n) {
+        List<String> ans=new ArrayList<>();
+        solve(n,0,0,"",ans);
+        return ans;
     }
 }
