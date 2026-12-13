@@ -8,6 +8,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0056-merge-intervals) |
+| [0238-product-of-array-except-self](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
@@ -33,6 +34,7 @@ All leetcode problems at one place
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
