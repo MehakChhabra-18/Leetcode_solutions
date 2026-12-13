@@ -16,6 +16,7 @@ All leetcode problems at one place
 | [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0875-koko-eating-bananas](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Sorting
 |  |
@@ -52,6 +53,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Trie
 |  |
