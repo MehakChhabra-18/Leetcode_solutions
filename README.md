@@ -7,6 +7,7 @@ All leetcode problems at one place
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0238-product-of-array-except-self](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
@@ -50,6 +51,7 @@ All leetcode problems at one place
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Trie
 |  |
