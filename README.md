@@ -47,6 +47,7 @@ All leetcode problems at one place
 | ------- |
 | [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Binary Search
@@ -91,6 +92,7 @@ All leetcode problems at one place
 ## Hash Table
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Stack
@@ -119,4 +121,8 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
