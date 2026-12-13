@@ -7,6 +7,7 @@ All leetcode problems at one place
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0056-merge-intervals) |
 | [0238-product-of-array-except-self](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
@@ -91,11 +92,13 @@ All leetcode problems at one place
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 ## Backtracking
 |  |
 | ------- |
@@ -104,4 +107,12 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
