@@ -49,6 +49,7 @@ All leetcode problems at one place
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1143-longest-common-subsequence](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
 ## Binary Search
 |  |
@@ -105,6 +106,7 @@ All leetcode problems at one place
 | ------- |
 | [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [1143-longest-common-subsequence](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 ## Backtracking
 |  |
 | ------- |
@@ -125,4 +127,8 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
