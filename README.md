@@ -10,6 +10,7 @@ All leetcode problems at one place
 | [0033-search-in-rotated-sorted-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0056-merge-intervals) |
+| [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
@@ -69,6 +70,7 @@ All leetcode problems at one place
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Divide and Conquer
 |  |
@@ -89,6 +91,7 @@ All leetcode problems at one place
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
 ## Hash Table
 |  |
@@ -131,4 +134,12 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
