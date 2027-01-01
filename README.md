@@ -111,6 +111,7 @@ All leetcode problems at one place
 | ------- |
 | [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0062-unique-paths) |
 | [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0518-coin-change-ii) |
 | [1143-longest-common-subsequence](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
@@ -157,4 +158,12 @@ All leetcode problems at one place
 | ------- |
 | [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0518-coin-change-ii) |
+## Math
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0062-unique-paths) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
