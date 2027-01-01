@@ -15,6 +15,7 @@ All leetcode problems at one place
 | [0303-range-sum-query-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0307-range-sum-query-mutable) |
+| [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
@@ -109,6 +110,7 @@ All leetcode problems at one place
 | ------- |
 | [0022-generate-parentheses](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
 | [1143-longest-common-subsequence](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 ## Backtracking
 |  |
@@ -138,8 +140,17 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0200-number-of-islands) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
