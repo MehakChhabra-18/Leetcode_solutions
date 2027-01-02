@@ -21,6 +21,7 @@ All leetcode problems at one place
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 | [1268-search-suggestions-system](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1268-search-suggestions-system) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 ## Sorting
 |  |
 | ------- |
@@ -103,6 +104,7 @@ All leetcode problems at one place
 | [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 ## Stack
 |  |
 | ------- |
@@ -205,4 +207,8 @@ All leetcode problems at one place
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
+## Counting
+|  |
+| ------- |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 <!---LeetCode Topics End-->
