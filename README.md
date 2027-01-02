@@ -169,6 +169,7 @@ All leetcode problems at one place
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0062-unique-paths) |
 ## Combinatorics
 |  |
@@ -177,6 +178,7 @@ All leetcode problems at one place
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
@@ -188,6 +190,7 @@ All leetcode problems at one place
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
