@@ -98,6 +98,7 @@ All leetcode problems at one place
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -127,6 +128,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Monotonic Stack
 |  |
@@ -170,10 +172,15 @@ All leetcode problems at one place
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
