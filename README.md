@@ -106,6 +106,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Dynamic Programming
 |  |
@@ -129,6 +130,7 @@ All leetcode problems at one place
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Monotonic Stack
 |  |
@@ -174,11 +176,13 @@ All leetcode problems at one place
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
