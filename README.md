@@ -99,6 +99,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -131,6 +132,7 @@ All leetcode problems at one place
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Monotonic Stack
@@ -177,6 +179,7 @@ All leetcode problems at one place
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -189,4 +192,5 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
