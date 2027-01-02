@@ -127,6 +127,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -170,6 +171,7 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
