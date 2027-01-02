@@ -166,4 +166,12 @@ All leetcode problems at one place
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0062-unique-paths) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/MehakChhabra-18/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
